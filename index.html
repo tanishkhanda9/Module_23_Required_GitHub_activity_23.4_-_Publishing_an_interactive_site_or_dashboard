@@ -1,3 +1,75 @@
-<h1>New Site with Pages</h1>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanishk Handa — Portfolio</title>
+  <style>
+    :root { --w: 760px; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0; color: #111; }
+    header { padding: 48px 16px 12px; text-align: center; border-bottom: 1px solid #eee; }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; color: #555; }
+    main { max-width: var(--w); margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; }
+    h2 { margin-top: 28px; }
+    .grid { display: grid; gap: 12px; }
+    @media (min-width: 720px){ .grid { grid-template-columns: repeat(2, 1fr);} }
+    .card { border: 1px solid #eaeaea; border-radius: 12px; padding: 16px; }
+    a { color: inherit; }
+    footer { border-top: 1px solid #eee; padding: 16px; text-align: center; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tanishk Handa</h1>
+    <p>Zurich, Switzerland • Finance & Analytics • Xylem FLDP</p>
+  </header>
 
-<p>This is a new site created with GitHub pages.</p>
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        I’m a finance & analytics professional based in Switzerland, currently in Xylem Inc.’s Finance Leadership
+        Development Program. I build robust Excel/Power BI/OneStream models for FP&A—monthly reviews, weekly flashes,
+        and multi-entity margin/variance analysis. I’m pursuing Imperial College Business School’s
+        <em>Professional Certificate in Data Analytics (PCiDA)</em> and actively upskilling in Python for
+        quant finance and algorithmic trading.
+      </p>
+      <p><strong>Interests:</strong> quantitative finance, portfolio analytics, F1 data, financial modeling, and long-term wealth building.</p>
+      <p><strong>Contact / Links:</strong>
+        <a href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a> •
+        <a href="mailto:you@example.com">Email</a> •
+        <a href="https://www.linkedin.com/in/YOUR-LINK" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>FP&A Systems — Western Europe</h3>
+          <p>Weekly Flash and Monthly Business Review models across 16 legal entities: orders/sales variance analysis, margin bridges, and KPI dashboards in Excel + Power BI + OneStream.</p>
+        </article>
+        <article class="card">
+          <h3>PCiDA Capstone — F1 Tire Degradation</h3>
+          <p>Built a data pipeline and ML analysis around tire degradation patterns; explored feature engineering and model comparison on lap-time dynamics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="goals">
+      <h2>Current goals</h2>
+      <ul>
+        <li>Advance Python for fixed income & derivatives analytics.</li>
+        <li>Publish reproducible dashboards for markets and portfolios.</li>
+        <li>Earn Swiss citizenship and grow a long-term portfolio.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Tanishk Handa
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
